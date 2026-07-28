@@ -1,6 +1,6 @@
 # t1c_riscv_cpu
 
-A Quartus-based RV32I RISC-V CPU implementation for the E-Yantra project.
+A Quartus-based RV32I RISC-V CPU implementation.
 
 ## Overview
 
